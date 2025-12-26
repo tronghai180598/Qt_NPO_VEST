@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/img">
+    <file alias="Image1_school.png">img/Image1_school.png</file>
+    <file alias="Image2_Floor.png">img/Image2_Floor.png</file>
+    <file alias="Image3_Onoff.png">img/Image3_Onoff.png</file>
+    <file alias="Image3_onbutton.png">img/Image3_onbutton.png</file>
+    <file alias="Image3_offbutton.png">img/Image3_offbutton.png</file>
+    <file alias="Image2_BlockA_Floor1.png">img/Image 2_BlockA_Floor 1.png</file>
+  </qresource>
+</RCC>

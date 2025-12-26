@@ -1,0 +1,47 @@
+{
+  "mnemo": {
+    "tabs": [
+      {
+        "id": 0,
+        "elms": [
+          { "bg": "bg0.png", "x": 0, "y": 0, "w": 1024, "h": 1024 },
+
+          { "x": 254, "y": 624, "w": 85, "h": 32, "cmd": "intab", "val": 100, "rm": "Go tab 100" }
+        ]
+      },
+
+      {
+        "id": 100,
+        "elms": [
+          { "bg": "bg01.png", "x": 0, "y": 0, "w": 1024, "h": 1024 },
+
+          { "x": 265, "y": 512, "w": 40, "h": 28, "cmd": "intab", "val": 101, "rm": "Go tab 101" },
+          { "x": 870, "y": 60,  "w": 100, "h": 100, "cmd": "intab", "val": 0,   "rm": "Home" }
+
+        ]
+      },
+
+      {
+        "id": 101,
+        "elms": [
+          { "bg": "bg0101.png", "x": 0, "y": 0, "w": 1024, "h": 1024 },
+
+          { "x": 870, "y": 50, "w": 130, "h": 70, "cmd": "intab", "val": 100, "rm": "Back" },
+          { "x": 985, "y": 20, "w": 20,  "h": 20, "cmd": "intab", "val": 0,   "rm": "Home" },
+
+          { "x": 40, "y": 236, "w": 220, "h": 90, "cmd": "get", "tgName": "MainPortRTU1.Unit1.Power", "val": -1, "img": "btOff.png", "rm": "fallback" },
+          { "x": 40, "y": 236, "w": 220, "h": 90, "cmd": "get", "tgName": "MainPortRTU1.Unit1.Power", "val":  0, "img": "btOff.png", "rm": "state 0" },
+          { "x": 40, "y": 236, "w": 220, "h": 90, "cmd": "get", "tgName": "MainPortRTU1.Unit1.Power", "val":  1, "img": "btOn.png",  "rm": "state 1" },
+
+          { "x": 50, "y": 130, "w": 70, "h": 70, "cmd": "get", "tgName": "MainPortRTU1.Unit1.Power", "val":  -1, "img": "lOffff.png", "rm": "state 0" },
+          { "x": 170, "y": 130, "w": 70, "h": 70, "cmd": "get", "tgName": "MainPortRTU1.Unit1.Power", "val":  1, "img": "lOnnnn.png",  "rm": "state 1" },   
+
+          { "x": 40,  "y": 236, "w": 110, "h": 90, "cmd": "set", "tgName": "MainPortRTU1.Unit1.Power", "val": -1, "rm": "OFF" },
+          { "x": 150, "y": 236, "w": 110, "h": 90, "cmd": "set", "tgName": "MainPortRTU1.Unit1.Power", "val":  1, "rm": "ON"  }
+
+
+        ]
+      }
+    ]
+  }
+}
